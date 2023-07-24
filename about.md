@@ -9,10 +9,14 @@ Hello! I am an internet entrepreneur based in Cambridge, UK.
 During my career in software and business, I have:
 
 *   Co-founded, and acted as CTO and COO, for four startup businesses including one venture-backed.
-*   Worked for small and large companies (including Citi) developing desktop and networked applications.
-*   Built independent games and web projects.
+*   Worked for small and large companies developing desktop and networked applications.
+*   Built independent open source and web projects.
 
 Here are some companies and projects that I have created:
+
+## Endid
+
+[Endid.app](https://endid.app/) provides intelligent workflow monitoring for GitHub Actions within Slack.
 
 ## ContainDS
 
@@ -39,9 +43,9 @@ I am also the author of [PDF Embedder](https://wp-pdf.com/) for WordPress.
 
 [Conversocial](http://www.conversocial.com/ "Conversocial") is an enterprise SaaS application to deliver social customer service over Facebook and Twitter, used by companies including Sephora, Groupon, Tesco, Net A Porter, McDonalds and more.
 
-I co-founded the company in 2010 along with Joshua March, and to date it has raised $24m in Venture Capital funding from DFJ Esprit, Octopus Investments, and Dawn Capital. I acted as CTO, and then COO until my semi-retirement in 2013.
+I co-founded the company in 2010 along with Joshua March, and it raised venture capital funding from DFJ Esprit, Octopus Investments, and Dawn Capital. I acted as CTO, and then COO until 2013.
 
-Conversocial was spun-off from iPlatform, below.
+Conversocial was acquired by Verint (Nasdaq: VRNT) for $50m in 2021.
 
 ## [![iPlatform](/images/about/iPlatform.jpg)](http://theiplatform.com/)
 
@@ -83,4 +87,5 @@ Or there is a browser based version on [Classic Reload here](https://classicrelo
 
 # Contact me
 
-Via my [github profile](https://github.com/danlester)
+Via my [GitHub profile](https://github.com/danlester) 
+{% if site.footer-links.linkedin %} or [LinkedIn](https://www.linkedin.com/in/{{ site.footer-links.linkedin }}){% endif %}
