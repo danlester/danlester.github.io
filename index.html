@@ -1,9 +1,11 @@
 ---
 layout: default
+pagination: 
+  enabled: true
 ---
 
 <div class="posts">
-  {% for post in site.posts %}
+  {% for post in paginator.posts %}
     <article class="post">
 
       <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
@@ -15,4 +17,21 @@ layout: default
       <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
     </article>
   {% endfor %}
+
+{% if paginator.total_pages > 1 %}
+<div>
+  {% if paginator.previous_page %}
+  <span>
+    <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}">&lbarr; Newer Posts</a>
+  </span>
+  {% endif %}
+  &nbsp;
+  {% if paginator.next_page %}
+  <span>
+    <a href="{{ paginator.next_page_path | prepend: site.baseurl }}">Older Posts &rbarr;</a>
+  </span>
+  {% endif %}
+</div>
+{% endif %}
+
 </div>
