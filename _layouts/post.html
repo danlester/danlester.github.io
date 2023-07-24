@@ -13,5 +13,13 @@ layout: default
     Written on {{ page.date | date: "%B %e, %Y" }}
   </div>
 
-  {% include disqus.html %}
+  <div class="tags">
+    <span>Tags: 
+      {% for tag in page.tags %}
+        <span>
+          <a href="/{{ site.tag_page_dir }}/{{ tag | slugify: 'pretty' }}/">{{ tag }}</a>
+        </span>
+      {% endfor %}
+    </span>
+  </div>
 </article>

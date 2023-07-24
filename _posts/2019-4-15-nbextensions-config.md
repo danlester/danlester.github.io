@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How config and installation works for Jupyter Notebook Extensions
+tags: techexp
 ---
 
 If you're working with Jupyter Notebook extensions (nbextensions) you may have used commands such as `jupyter nbextension enable <extension name>` to make them work or to stop them from loading temporarily.

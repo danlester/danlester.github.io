@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Converting Jupyter Notebooks to Excel spreadsheets
+tags: prodlaunch news
 ---
 
 I am pleased to announce the release of [nb2xls](https://github.com/ideonate/nb2xls): Convert Jupyter notebooks to Excel Spreadsheets, through a new 'Download As' option or via nbconvert on the command line.

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Introducing Jupyter Innotater
+tags: prodlaunch news
 ---
 
 In a data science or machine learning project, you may prepare and study images or other data within a Jupyter notebook then need to annotate the data to augment the training or fix errors in your source data.

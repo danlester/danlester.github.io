@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Use Jupyter through Docker without learning computer science
+tags: prodlaunch news
 ---
 
 Ideonate has released ContainDS: a simple user interface allowing you to easily run Jupyter Lab or Notebooks through virtual environments on your Windows or Mac computer.

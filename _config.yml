@@ -53,7 +53,7 @@ baseurl: ""
 # !! You don't need to change any of the configuration flags below !!
 #
 
-permalink: /:title/
+permalink: /:categories/:title/
 
 # The release of Jekyll Now that you're using
 version: v1.2.0
@@ -72,11 +72,15 @@ kramdown:
 sass:
   style: :expanded # You might prefer to minify using :compressed
 
+tag_page_layout: tag
+tag_page_dir: tags
+
 # Use the following plug-ins
 plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
   - jekyll-gist
+  - jekyll/tagging
 
 # Exclude these files from your production _site
 exclude:
