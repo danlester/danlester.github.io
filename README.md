@@ -1,8 +1,3 @@
-Built by AWS Amplify in us-east-2.
+# danlester.com
 
-Run locally:
-
-```
-# bundle install
-jekyll serve --watch
-```
+Plain static site served by GitHub Pages from `master`. No build step: edit `index.html` and push.

@@ -1,37 +1,22 @@
----
-layout: default
-pagination: 
-  enabled: true
----
-
-<div class="posts">
-  {% for post in paginator.posts %}
-    <article class="post">
-
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-
-      <div class="entry">
-        {{ post.excerpt }}
-      </div>
-
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-
-{% if paginator.total_pages > 1 %}
-<div>
-  {% if paginator.previous_page %}
-  <span>
-    <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}">&lbarr; Newer Posts</a>
-  </span>
-  {% endif %}
-  &nbsp;
-  {% if paginator.next_page %}
-  <span>
-    <a href="{{ paginator.next_page_path | prepend: site.baseurl }}">Older Posts &rbarr;</a>
-  </span>
-  {% endif %}
-</div>
-{% endif %}
-
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dan Lester</title>
+<meta name="description" content="Entrepreneur based in Cambridge, UK.">
+<link rel="icon" href="/dan.jpg">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 34rem; margin: 4rem auto; padding: 0 1.5rem; line-height: 1.6; color: #222; }
+  img { width: 96px; height: 96px; border-radius: 50%; }
+  h1 { margin: 1rem 0 0; }
+  a { color: #0b62c4; }
+</style>
+</head>
+<body>
+<img src="/dan.jpg" alt="Dan Lester">
+<h1>Dan Lester</h1>
+<p>Entrepreneur based in Cambridge, UK.</p>
+<p>Find me on <a href="https://github.com/danlester">GitHub</a> and <a href="https://www.linkedin.com/in/lesterdan">LinkedIn</a>.</p>
+</body>
+</html>
